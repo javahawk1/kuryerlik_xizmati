@@ -1,0 +1,1318 @@
+{
+	"info": {
+		"_postman_id": "3f706c32-2a7f-49d3-b5fc-499586164a5b",
+		"name": "courier_service",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47816363",
+		"_collection_link": "https://djakhadeveloper-7666770.postman.co/workspace/Javokhir-Mamadiyarov's-Workspac~f99bb661-a242-4c94-88fa-a9c1c8a9848a/collection/47816363-3f706c32-2a7f-49d3-b5fc-499586164a5b?action=share&source=collection_link&creator=47816363"
+	},
+	"item": [
+		{
+			"name": "branch",
+			"item": [
+				{
+					"name": "getAllBranches",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/branch",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"branch"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "addBranch",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Chilonzor Branch\",\r\n  \"address\": \"Chilonzor 10-daha\",\r\n  \"location\": \"41.2854, 69.2031\",\r\n  \"phone_number\": \"+998901234567\",\r\n  \"status\": \"active\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/branch",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"branch"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getBranchById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Chilonzor Branch\",\r\n  \"address\": \"Chilonzor 10-daha\",\r\n  \"location\": \"41.2854, 69.2031\",\r\n  \"phone_number\": \"+998901234567\",\r\n  \"status\": \"active\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/branch/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"branch",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updateBranch",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Yangi Chilonzor Branch\",\r\n  \"address\": \"Chilonzor 20-daha\",\r\n  \"location\": \"41.3000, 69.2100\",\r\n  \"phone_number\": \"+998909876543\",\r\n  \"status\": \"inactive\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/branch/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"branch",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteBranch",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"Yangi Chilonzor Branch\",\r\n  \"address\": \"Chilonzor 20-daha\",\r\n  \"location\": \"41.3000, 69.2100\",\r\n  \"phone_number\": \"+998909876543\",\r\n  \"status\": \"inactive\"\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/branch/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"branch",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "admin",
+			"item": [
+				{
+					"name": "getAllAdmins",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:3001/api/admin",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3001",
+							"path": [
+								"api",
+								"admin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "addAdmin",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"husan\",\r\n  \"email\": \"husan@example.com\",\r\n  \"password\": \"123456\",\r\n  \"role\": \"admin\",\r\n  \"status\": \"active\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/admin",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"admin"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getAdminById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"hasan\",\r\n  \"email\": \"hasan@example.com\",\r\n  \"password\": \"123456\",\r\n  \"role\": \"admin\",\r\n  \"status\": \"active\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/admin/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"admin",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updateAdmin",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"husan\",\r\n  \"status\": \"inactive\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/admin/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"admin",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteAdmin",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"husan\",\r\n  \"status\": \"inactive\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/admin/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"admin",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "adminAuth",
+			"item": [
+				{
+					"name": "login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"husan@example.com\",\r\n    \"password\": \"123456\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/admin/login",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"admin",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "logout",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"hasan\",\r\n  \"email\": \"hasan@example.com\",\r\n  \"password\": \"123456\",\r\n  \"role\": \"admin\",\r\n  \"status\": \"active\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/admin/logout",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"admin",
+								"logout"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "refresh",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"hasan\",\r\n  \"email\": \"hasan@example.com\",\r\n  \"password\": \"123456\",\r\n  \"role\": \"admin\",\r\n  \"status\": \"active\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/admin/refresh",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"admin",
+								"refresh"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "courier",
+			"item": [
+				{
+					"name": "getCourier",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"hasan\",\r\n  \"email\": \"hasan@example.com\",\r\n  \"password\": \"123456\",\r\n  \"role\": \"admin\",\r\n  \"status\": \"active\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/courier",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"courier"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "addCourier",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"first_name\": \"Ali\",\r\n  \"last_name\": \"Valiyev\",\r\n  \"branch_id\": 1,\r\n  \"phone_number\": \"998901234567\",\r\n  \"email\": \"ali.valiyev@example.com\",\r\n  \"password\": \"StrongPassword123\",\r\n  \"vehicle_type\": \"motorbike\",\r\n  \"status\": \"active\",\r\n  \"rating\": 4.75,\r\n  \"address\": \"Toshkent, Chilonzor tumani\",\r\n  \"location\": \"41.311081, 69.240562\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/courier",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"courier"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getCourierById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"first_name\": \"Ali\",\r\n  \"last_name\": \"Valiyev\",\r\n  \"branch_id\": 1,\r\n  \"phone_number\": \"998901234567\",\r\n  \"email\": \"ali.valiyev@example.com\",\r\n  \"password\": \"StrongPassword123\",\r\n  \"vehicle_type\": \"motorbike\",\r\n  \"status\": \"active\",\r\n  \"rating\": 4.75,\r\n  \"address\": \"Toshkent, Chilonzor tumani\",\r\n  \"location\": \"41.311081, 69.240562\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/courier/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"courier",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updateCourier",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"first_name\": \"Vali\",\r\n    \"last_name\": \"aliyev\",\r\n    \"email\": \"ali.va1232i2ye@v1231example.com\",\r\n    \"vehicle_type\": \"motorbike\",\r\n    \"status\": \"active\",\r\n    \"password\": \"11111111\",\r\n    \"rating\": \"4.5\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/courier/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"courier",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteCourier",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"first_name\": \"Vali\",\r\n    \"last_name\": \"aliyev\",\r\n    \"email\": \"ali.va1232i2ye@v1231example.com\",\r\n    \"vehicle_type\": \"motorbike\",\r\n    \"status\": \"active\",\r\n    \"password\": \"11111111\",\r\n    \"rating\": \"4.5\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/courier/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"courier",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "courierAuth",
+			"item": [
+				{
+					"name": "login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"ali.vali2ye@vexample.com\",\r\n    \"password\": \"StrongPassword123\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/courier/login",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"courier",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "logout",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"first_name\": \"Vali\",\r\n    \"last_name\": \"aliyev\",\r\n    \"email\": \"ali.va1232i2ye@v1231example.com\",\r\n    \"vehicle_type\": \"motorbike\",\r\n    \"status\": \"active\",\r\n    \"password\": \"11111111\",\r\n    \"rating\": \"4.5\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/courier/logout",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"courier",
+								"logout"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "refresh",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"ali.va1232i2ye@v1231example.com\",\r\n    \"password\": \"11111111\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/courier/refresh",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"courier",
+								"refresh"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "user",
+			"item": [
+				{
+					"name": "getAllUsers",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\": \"ali.va1232i2ye@v1231example.com\",\r\n    \"password\": \"11111111\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/user",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"user"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "addUser",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"first_name\": \"Ali\",\r\n  \"last_name\": \"Valiyev\",\r\n  \"phone_number\": \"+998921234267\",\r\n  \"email\": \"ali2@2xa2ple.com\",\r\n  \"password\": \"123456\",\r\n  \"status\": \"active\",\r\n  \"address\": \"Toshkent, Chilonzor\",\r\n  \"location\": \"41.3111, 69.2797\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/user",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"user"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getUserById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"first_name\": \"Ali\",\r\n  \"last_name\": \"Valiyev\",\r\n  \"phone_number\": \"+998901234267\",\r\n  \"email\": \"ali2@exa2ple.com\",\r\n  \"password\": \"123456\",\r\n  \"status\": \"active\",\r\n  \"address\": \"Toshkent, Chilonzor\",\r\n  \"location\": \"41.3111, 69.2797\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/user/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updateUser",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"first_name\": \"Ali\",\r\n  \"last_name\": \"Valiyev\",\r\n  \"phone_number\": \"+998901234267\",\r\n  \"email\": \"ali2@exa2ple.com\",\r\n  \"password\": \"123456\",\r\n  \"status\": \"active\",\r\n  \"address\": \"Toshkent, Chilonzor\",\r\n  \"location\": \"41.3111, 69.2797\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/user/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteUser",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"first_name\": \"Ali\",\r\n  \"last_name\": \"Valiyev\",\r\n  \"phone_number\": \"+998901234267\",\r\n  \"email\": \"ali2@exa2ple.com\",\r\n  \"password\": \"123456\",\r\n  \"status\": \"active\",\r\n  \"address\": \"Toshkent, Chilonzor\",\r\n  \"location\": \"41.3111, 69.2797\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/user/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "userAuth",
+			"item": [
+				{
+					"name": "login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"email\": \"ali2@exa2ple.com\",\r\n  \"password\": \"123456\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/user/login",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "logout",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"first_name\": \"Ali\",\r\n  \"last_name\": \"Valiyev\",\r\n  \"phone_number\": \"+998901234267\",\r\n  \"email\": \"ali2@exa2ple.com\",\r\n  \"password\": \"123456\",\r\n  \"status\": \"active\",\r\n  \"address\": \"Toshkent, Chilonzor\",\r\n  \"location\": \"41.3111, 69.2797\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/user/logout",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"logout"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "refresh",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"first_name\": \"Ali\",\r\n  \"last_name\": \"Valiyev\",\r\n  \"phone_number\": \"+998901234267\",\r\n  \"email\": \"ali2@exa2ple.com\",\r\n  \"password\": \"123456\",\r\n  \"status\": \"active\",\r\n  \"address\": \"Toshkent, Chilonzor\",\r\n  \"location\": \"41.3111, 69.2797\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/user/refresh",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"user",
+								"refresh"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "service",
+			"item": [
+				{
+					"name": "getAllService",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"first_name\": \"Ali\",\r\n  \"last_name\": \"Valiyev\",\r\n  \"phone_number\": \"+998901234267\",\r\n  \"email\": \"ali2@exa2ple.com\",\r\n  \"password\": \"123456\",\r\n  \"status\": \"active\",\r\n  \"address\": \"Toshkent, Chilonzor\",\r\n  \"location\": \"41.3111, 69.2797\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/service",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"service"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "addService",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"express\",\r\n    \"description\": \"Fast delivery within 24 hours\",\r\n    \"base_price\": 15000,\r\n    \"price_per_km\": 2000,\r\n    \"estimated_time\": \"1 day\",\r\n    \"status\": \"active\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/service",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"service"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getServiceById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"express\",\r\n    \"description\": \"Fast delivery within 24 hours\",\r\n    \"base_price\": 15000,\r\n    \"price_per_km\": 2000,\r\n    \"estimated_time\": \"1 day\",\r\n    \"status\": \"active\"\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/service/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"service",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updateService",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"express\",\r\n    \"description\": \"Fast delivery2 within 24 hours\",\r\n    \"base_price\": \"150020.00\",\r\n    \"price_per_km\": \"2000.00\",\r\n    \"estimated_time\": \"1 day\",\r\n    \"status\": \"active\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/service/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"service",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteService",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"express\",\r\n    \"description\": \"Fast delivery2 within 24 hours\",\r\n    \"base_price\": \"150020.00\",\r\n    \"price_per_km\": \"2000.00\",\r\n    \"estimated_time\": \"1 day\",\r\n    \"status\": \"active\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/service/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"service",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "order",
+			"item": [
+				{
+					"name": "getAllOrders",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"express\",\r\n    \"description\": \"Fast delivery2 within 24 hours\",\r\n    \"base_price\": \"150020.00\",\r\n    \"price_per_km\": \"2000.00\",\r\n    \"estimated_time\": \"1 day\",\r\n    \"status\": \"active\"\r\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/order",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"order"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "addOrder",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"service_id\": 1,\r\n    \"user_id\": 2,\r\n    \"courier_id\": 3,\r\n    \"pickup_address\": \"123 Main Street, Tashkent\",\r\n    \"pickup_location\": \"41.311081,69.240562\",\r\n    \"delivery_address\": \"456 Second Street, Tashkent\",\r\n    \"delivery_location\": \"41.327546,69.281227\",\r\n    \"price\": 50000,\r\n    \"paid_amount\": 20000,\r\n    \"remaining_amount\": 30000,\r\n    \"status\": \"pending\",\r\n    \"delivered_at\": null\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/order",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"order"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getOrderById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"service_id\": 1,\r\n    \"user_id\": 2,\r\n    \"courier_id\": 3,\r\n    \"pickup_address\": \"123 Main Street, Tashkent\",\r\n    \"pickup_location\": \"41.311081,69.240562\",\r\n    \"delivery_address\": \"456 Second Street, Tashkent\",\r\n    \"delivery_location\": \"41.327546,69.281227\",\r\n    \"price\": 50000,\r\n    \"paid_amount\": 20000,\r\n    \"remaining_amount\": 30000,\r\n    \"status\": \"pending\",\r\n    \"delivered_at\": null\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/order/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"order",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updateOrder",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"pickup_address\": \"321 Main Street, Samarkand\",\r\n    \"pickup_location\": \"38.311081,69.240562\",\r\n    \"delivery_address\": \"666 Second Street, Tashkent\",\r\n    \"delivery_location\": \"41.327546,69.281227\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/order/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"order",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteOrder",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"pickup_address\": \"321 Main Street, Samarkand\",\r\n    \"pickup_location\": \"38.311081,69.240562\",\r\n    \"delivery_address\": \"666 Second Street, Tashkent\",\r\n    \"delivery_location\": \"41.327546,69.281227\"\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/order/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"order",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "payment",
+			"item": [
+				{
+					"name": "getAllPayment",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"pickup_address\": \"321 Main Street, Samarkand\",\r\n    \"pickup_location\": \"38.311081,69.240562\",\r\n    \"delivery_address\": \"666 Second Street, Tashkent\",\r\n    \"delivery_location\": \"41.327546,69.281227\"\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/payment",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"payment"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "addPayment",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"order_id\": 1,\r\n    \"user_id\": 2,\r\n    \"amount\": 50000,\r\n    \"method\": \"card\",\r\n    \"status\": \"pending\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/payment",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"payment"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getPaymentById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"order_id\": 1,\r\n    \"user_id\": 2,\r\n    \"amount\": 50000,\r\n    \"method\": \"card\",\r\n    \"status\": \"pending\"\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/payment/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"payment",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updatePayment",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"order_id\": 1,\r\n    \"user_id\": 2,\r\n    \"amount\": 1000000,\r\n    \"method\": \"click\",\r\n    \"status\": \"pending\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/payment/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"payment",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deletePayment",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"order_id\": 1,\r\n    \"user_id\": 2,\r\n    \"amount\": 1000000,\r\n    \"method\": \"click\",\r\n    \"status\": \"pending\"\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/payment/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"payment",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "orderItem",
+			"item": [
+				{
+					"name": "getAllOrderItem",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"order_id\": 1,\r\n    \"user_id\": 2,\r\n    \"amount\": 1000000,\r\n    \"method\": \"click\",\r\n    \"status\": \"pending\"\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/order_item",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"order_item"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "addOrderItem",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"order_id\": 1,\r\n    \"item_name\": \"Laptop\",\r\n    \"quantity\": 2,\r\n    \"weight\": 1.5,\r\n    \"price\": 4500000,\r\n    \"note\": \"Handle with care\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/order_item",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"order_item"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getOrderItemById",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"order_id\": 1,\r\n    \"item_name\": \"Laptop\",\r\n    \"quantity\": 2,\r\n    \"weight\": 1.5,\r\n    \"price\": 4500000,\r\n    \"note\": \"Handle with care\"\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/order_item/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"order_item",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updateOrderItem",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"order_id\": 2,\r\n    \"item_name\": \"Phone\",\r\n    \"quantity\": 1,\r\n    \"weight\": 1.5,\r\n    \"price\": 10000,\r\n    \"note\": \"Handle with care\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/order_item/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"order_item",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteOrderItem",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"order_id\": 2,\r\n    \"item_name\": \"Phone\",\r\n    \"quantity\": 1,\r\n    \"weight\": 1.5,\r\n    \"price\": 10000,\r\n    \"note\": \"Handle with care\"\r\n}\r\n"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/order_item/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"order_item",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

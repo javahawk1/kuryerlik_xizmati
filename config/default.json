@@ -1,0 +1,14 @@
+{
+    "port": 3001,
+    "db_host": "localhost",
+    "db_username": "postgres",
+    "db_password": "1234",
+    "db_port": 5432,
+    "db_name": "courier_service",
+    "access_key": "MyVeryVerySecretAccessKey",
+    "refresh_key": "MyVeryVerySecretRefreshKey",
+    "access_time": "15h",
+    "refresh_time": "15d",
+    "cookie_refresh_token_time": 1296000000,
+    "secret": "maxfiy"
+}
